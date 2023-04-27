@@ -4,8 +4,9 @@
   "description": "",
   "main": "built/server.js",
   "scripts": {
-    "start": "node built/server.js",
-    "build": "tsc"
+    "start": "node init && node built/server.js",
+    "build": "node init && tsc",
+    "preinstall": "node dist/setup.js"
   },
   "keywords": [
     "api",
@@ -26,6 +27,7 @@
     "express": "^4.18.2",
     "express-async-handler": "^1.2.0",
     "moralis": "^2.10.0",
+    "node-fetch": "^3.3.2",
     "typescript": "^4.8.4"
   },
   "devDependencies": {
